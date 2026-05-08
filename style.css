@@ -1,0 +1,154 @@
+body
+{
+    background-color: rgb(30,30,30);
+}
+
+h1
+{
+    color: white;
+    font-size: xx-large;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+body p
+{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    position: relative;
+    width: 90vw;
+    left: 2vw
+}
+
+a
+{
+    color: rgb(200,200,200);
+    text-decoration: none;
+    font-size: xx-large;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: 500ms;
+}
+
+a:hover
+{
+    
+    color: white;
+    transition: 500ms;
+}
+
+.UL
+{
+    position: fixed;
+    color: white;
+    z-index: 1000;
+    border-radius: 5px;
+    background-color: rgb(10, 10, 10);
+    bottom: 4vh;
+    width: 30vw;
+    height: 5vh;
+    font-size: 100%;
+    text-align: center;
+    align-items: center;
+    font-display: auto;
+    line-height: 5vh;
+}
+
+
+.BL
+{
+    position: absolute;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #414141;
+    color: white;
+    text-decoration: none;
+    border-radius: 1px;
+    border: none;
+    cursor: pointer;
+    transition: 500ms;
+    height: 30vh;
+    
+}
+
+.BL:hover
+{
+    transition: 500ms;
+    background-color: #1c5c75;
+}
+
+.BL img
+{
+    width: 10vw;
+}
+.BL p
+{
+    width: 10vw;
+    color: white;
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    left: 0;
+    height: 10vh;
+    vertical-align: bottom;
+}
+
+h2
+{
+    color: rgb(187, 187, 187);
+    font-size: x-large;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: left;
+    position: relative;
+    width: 90vw;
+    left: 2vw
+}
+
+
+
+ol
+{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    position: relative;
+    width: 90vw;
+    left: 2vw
+}
+
+ul
+{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    position: relative;
+    width: 90vw;
+    left: 2vw
+}
+
+
+li a
+{
+    font-size: 100%;
+}
+
+.END
+{
+    font-size: xx-large;
+    color: rgba(0, 0, 0, 0);
+    width: 90vw;
+    height: 10vh;
+}
+
+span
+{
+    background-color: rgb(122, 96, 24);
+    color: white;
+
+}
+
+.Right
+{
+    right: 2vw;
+    text-align: right;
+}
